@@ -12,23 +12,6 @@
             background-color: #FAF6EE;
             color: #1A1A1A;
         }
-        /* Hiệu ứng mượt khi cuộn trang đến ID liên kết */
-        html {
-            scroll-behavior: smooth;
-        }
-        table {
-            border-collapse: collapse;
-            width: 100%;
-        }
-        th, td {
-            border: 1px solid #E5D5C0;
-            padding: 10px;
-            text-align: left;
-        }
-        th {
-            background-color: #F3ECE0;
-            color: #8C2318;
-        }
     </style>
 </head>
 <body class="min-h-screen flex flex-col">
@@ -92,51 +75,47 @@
                     </div>
                 </div>
 
-                <!-- VẬN DỤNG -->
+                <!-- VẬN DỤNG (SHOW CODE) -->
                 <div class="bg-[#FAF6EE] p-4 rounded-xl border border-[#E5D5C0]">
                     <h3 class="font-bold text-[#8C2318] text-lg mb-3">📌 Vận dụng:</h3>
                     
-                    <!-- Bước 2 (Hiển thị Bảng trước để bấm liên kết nội bộ) -->
-                    <p class="font-semibold text-[#8C2318] mb-2">Bước 2: Tạo liên kết từ các ô tên câu lạc bộ trong bảng trỏ tới id tương ứng:</p>
-                    <div class="overflow-x-auto mb-6 bg-[#FFFDF9] rounded-lg">
-                        <table>
-                            <tr>
-                                <th>Tên Câu lạc bộ</th>
-                                <th>Lịch hoạt động</th>
-                            </tr>
-                            <tr>
-                                <td><a href="#clb-bong-da" class="text-[#2A7B72] font-bold underline hover:text-[#C83E2B]">Câu lạc bộ Bóng đá</a></td>
-                                <td>Thứ Ba, Thứ Năm</td>
-                            </tr>
-                            <tr>
-                                <td><a href="#clb-cau-long" class="text-[#2A7B72] font-bold underline hover:text-[#C83E2B]">Câu lạc bộ Cầu lông</a></td>
-                                <td>Thứ Tư, Thứ Sáu</td>
-                            </tr>
-                        </table>
+                    <p class="font-semibold text-[#8C2318] mb-2">Bước 1: Tạo các phần nội dung giới thiệu ở dưới bảng kèm mã định danh (id):</p>
+                    <div class="bg-[#1A1A1A] text-[#FFFDF9] p-3 rounded-lg font-mono text-xs sm:text-sm overflow-x-auto mb-4">
+<pre>&lt;div id="clb-bong-da"&gt;
+    &lt;h3&gt;Câu lạc bộ Bóng đá&lt;/h3&gt;
+    &lt;p&gt;Địa điểm: Sân bóng trường&lt;/p&gt;
+    &lt;p&gt;Số thành viên: 30&lt;/p&gt;
+    &lt;p&gt;Thành tích: Giải Nhất cấp trường&lt;/p&gt;
+    &lt;p&gt;Phí hội viên: 50.000 VNĐ/tháng&lt;/p&gt;
+    &lt;p&gt;Điện thoại liên hệ: 0123456789&lt;/p&gt;
+&lt;/div&gt;
+
+&lt;div id="clb-cau-long"&gt;
+    &lt;h3&gt;Câu lạc bộ Cầu lông&lt;/h3&gt;
+    &lt;p&gt;Địa điểm: Nhà đa năng&lt;/p&gt;
+    &lt;p&gt;Số thành viên: 25&lt;/p&gt;
+    &lt;p&gt;Thành tích: Giải Nhì cấp huyện&lt;/p&gt;
+    &lt;p&gt;Phí hội viên: 40.000 VNĐ/tháng&lt;/p&gt;
+    &lt;p&gt;Điện thoại liên hệ: 0987654321&lt;/p&gt;
+&lt;/div&gt;</pre>
                     </div>
 
-                    <!-- Bước 1 (Các thẻ ID nhận liên kết) -->
-                    <p class="font-semibold text-[#8C2318] mb-2">Bước 1: Tạo các phần nội dung giới thiệu ở dưới bảng kèm mã định danh (id):</p>
-                    <div class="space-y-4 pt-2">
-                        
-                        <div id="clb-bong-da" class="bg-[#FFFDF9] p-4 rounded-lg border-2 border-[#2A7B72] shadow-sm">
-                            <h3 class="font-bold text-[#8C2318] text-base mb-1">⚽ Câu lạc bộ Bóng đá</h3>
-                            <p class="text-xs sm:text-sm"><strong>Địa điểm:</strong> Sân bóng trường</p>
-                            <p class="text-xs sm:text-sm"><strong>Số thành viên:</strong> 30</p>
-                            <p class="text-xs sm:text-sm"><strong>Thành tích:</strong> Giải Nhất cấp trường</p>
-                            <p class="text-xs sm:text-sm"><strong>Phí hội viên:</strong> 50.000 VNĐ/tháng</p>
-                            <p class="text-xs sm:text-sm"><strong>Điện thoại liên hệ:</strong> 0123456789</p>
-                        </div>
-
-                        <div id="clb-cau-long" class="bg-[#FFFDF9] p-4 rounded-lg border-2 border-[#2A7B72] shadow-sm">
-                            <h3 class="font-bold text-[#8C2318] text-base mb-1">🏸 Câu lạc bộ Cầu lông</h3>
-                            <p class="text-xs sm:text-sm"><strong>Địa điểm:</strong> Nhà đa năng</p>
-                            <p class="text-xs sm:text-sm"><strong>Số thành viên:</strong> 25</p>
-                            <p class="text-xs sm:text-sm"><strong>Thành tích:</strong> Giải Nhì cấp huyện</p>
-                            <p class="text-xs sm:text-sm"><strong>Phí hội viên:</strong> 40.000 VNĐ/tháng</p>
-                            <p class="text-xs sm:text-sm"><strong>Điện thoại liên hệ:</strong> 0987654321</p>
-                        </div>
-
+                    <p class="font-semibold text-[#8C2318] mb-2">Bước 2: Tạo liên kết từ các ô tên câu lạc bộ trong bảng trỏ tới id tương ứng:</p>
+                    <div class="bg-[#1A1A1A] text-[#FFFDF9] p-3 rounded-lg font-mono text-xs sm:text-sm overflow-x-auto">
+<pre>&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Tên Câu lạc bộ&lt;/th&gt;
+        &lt;th&gt;Lịch hoạt động&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;&lt;a href="#clb-bong-da"&gt;Câu lạc bộ Bóng đá&lt;/a&gt;&lt;/td&gt;
+        &lt;td&gt;Thứ Ba, Thứ Năm&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;&lt;a href="#clb-cau-long"&gt;Câu lạc bộ Cầu lông&lt;/a&gt;&lt;/td&gt;
+        &lt;td&gt;Thứ Tư, Thứ Sáu&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;</pre>
                     </div>
                 </div>
 
