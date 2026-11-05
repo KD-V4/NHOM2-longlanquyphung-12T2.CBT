@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 10: Tạo liên kết</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, Georgia, serif;
+            background-color: #FAF6EE;
+            color: #1A1A1A;
+        }
+        /* Hiệu ứng mượt khi cuộn trang đến ID liên kết */
+        html {
+            scroll-behavior: smooth;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+        th, td {
+            border: 1px solid #E5D5C0;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #F3ECE0;
+            color: #8C2318;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Header & Thanh điều hướng -->
+    <header class="bg-[#C83E2B] text-[#FFFDF9] shadow-md border-b-4 border-[#D4A237]">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <h1 class="text-xl sm:text-2xl font-bold tracking-wide">PORTAL NHÓM HỌC TẬP</h1>
+            <a href="index.html" class="px-3 py-1.5 bg-[#8C2318] text-[#E8BA5A] rounded-lg font-bold border border-[#D4A237] text-sm hover:bg-[#6e1a12] transition flex items-center space-x-1">
+                <span>⬅ Quay về Trang Chủ</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Nội dung chính của Bài 10 -->
+    <main class="container mx-auto px-4 py-8 flex-grow max-w-3xl">
+        <div class="bg-[#FFFDF9] p-6 sm:p-8 rounded-2xl shadow-md border-2 border-[#E5D5C0]">
+            
+            <!-- Header Tiêu đề Bài tập -->
+            <div class="border-b border-[#E5D5C0] pb-4 mb-6">
+                <span class="text-xs font-bold text-[#2A7B72] uppercase tracking-wider">Môn Tin Học 12 • Nhóm 2</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-[#8C2318] mt-1">BÀI 10: TẠO LIÊN KẾT</h2>
+                <div class="w-20 h-1 bg-[#D4A237] mt-3 rounded"></div>
+            </div>
+
+            <!-- Khung Nội Dung Bài Làm -->
+            <div class="space-y-6 text-sm sm:text-base text-[#554A3E] leading-relaxed">
+                
+                <!-- LUYỆN TẬP 1 -->
+                <div class="bg-[#FAF6EE] p-4 rounded-xl border border-[#E5D5C0]">
+                    <h3 class="font-bold text-[#8C2318] text-lg mb-2">📌 Luyện tập 1:</h3>
+                    <p class="mb-2">Đoạn mã để tạo liên kết quay về trang chủ <code>CLB.html</code> trong trang <code>thong_tin.html</code>:</p>
+                    <div class="bg-[#1A1A1A] text-[#E8BA5A] p-3 rounded-lg font-mono text-xs sm:text-sm overflow-x-auto">
+                        &lt;a href="CLB.html"&gt;Quay về trang chủ&lt;/a&gt;
+                    </div>
+                </div>
+
+                <!-- LUYỆN TẬP 2 -->
+                <div class="bg-[#FAF6EE] p-4 rounded-xl border border-[#E5D5C0]">
+                    <h3 class="font-bold text-[#8C2318] text-lg mb-2">📌 Luyện tập 2:</h3>
+                    <p class="mb-2">Mã nguồn HTML Giới thiệu bản thân và tạo liên kết tới Facebook bạn cùng lớp:</p>
+                    <div class="bg-[#1A1A1A] text-[#FFFDF9] p-3 rounded-lg font-mono text-xs sm:text-sm overflow-x-auto">
+<pre>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;Giới thiệu bản thân&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Giới thiệu bản thân&lt;/h1&gt;
+    &lt;p&gt;Xin chào! Mình là [Tên của bạn], học sinh lớp 12.&lt;/p&gt;
+    
+    &lt;h2&gt;Bạn cùng lớp&lt;/h2&gt;
+    &lt;ul&gt;
+        &lt;li&gt;&lt;a href="https://www.facebook.com/bạn_thứ_nhất" target="_blank"&gt;Facebook của Bạn 1&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.facebook.com/bạn_thứ_hai" target="_blank"&gt;Facebook của Bạn 2&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.facebook.com/bạn_thứ_ba" target="_blank"&gt;Facebook của Bạn 3&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+                    </div>
+                </div>
+
+                <!-- VẬN DỤNG -->
+                <div class="bg-[#FAF6EE] p-4 rounded-xl border border-[#E5D5C0]">
+                    <h3 class="font-bold text-[#8C2318] text-lg mb-3">📌 Vận dụng:</h3>
+                    
+                    <!-- Bước 2 (Hiển thị Bảng trước để bấm liên kết nội bộ) -->
+                    <p class="font-semibold text-[#8C2318] mb-2">Bước 2: Tạo liên kết từ các ô tên câu lạc bộ trong bảng trỏ tới id tương ứng:</p>
+                    <div class="overflow-x-auto mb-6 bg-[#FFFDF9] rounded-lg">
+                        <table>
+                            <tr>
+                                <th>Tên Câu lạc bộ</th>
+                                <th>Lịch hoạt động</th>
+                            </tr>
+                            <tr>
+                                <td><a href="#clb-bong-da" class="text-[#2A7B72] font-bold underline hover:text-[#C83E2B]">Câu lạc bộ Bóng đá</a></td>
+                                <td>Thứ Ba, Thứ Năm</td>
+                            </tr>
+                            <tr>
+                                <td><a href="#clb-cau-long" class="text-[#2A7B72] font-bold underline hover:text-[#C83E2B]">Câu lạc bộ Cầu lông</a></td>
+                                <td>Thứ Tư, Thứ Sáu</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <!-- Bước 1 (Các thẻ ID nhận liên kết) -->
+                    <p class="font-semibold text-[#8C2318] mb-2">Bước 1: Tạo các phần nội dung giới thiệu ở dưới bảng kèm mã định danh (id):</p>
+                    <div class="space-y-4 pt-2">
+                        
+                        <div id="clb-bong-da" class="bg-[#FFFDF9] p-4 rounded-lg border-2 border-[#2A7B72] shadow-sm">
+                            <h3 class="font-bold text-[#8C2318] text-base mb-1">⚽ Câu lạc bộ Bóng đá</h3>
+                            <p class="text-xs sm:text-sm"><strong>Địa điểm:</strong> Sân bóng trường</p>
+                            <p class="text-xs sm:text-sm"><strong>Số thành viên:</strong> 30</p>
+                            <p class="text-xs sm:text-sm"><strong>Thành tích:</strong> Giải Nhất cấp trường</p>
+                            <p class="text-xs sm:text-sm"><strong>Phí hội viên:</strong> 50.000 VNĐ/tháng</p>
+                            <p class="text-xs sm:text-sm"><strong>Điện thoại liên hệ:</strong> 0123456789</p>
+                        </div>
+
+                        <div id="clb-cau-long" class="bg-[#FFFDF9] p-4 rounded-lg border-2 border-[#2A7B72] shadow-sm">
+                            <h3 class="font-bold text-[#8C2318] text-base mb-1">🏸 Câu lạc bộ Cầu lông</h3>
+                            <p class="text-xs sm:text-sm"><strong>Địa điểm:</strong> Nhà đa năng</p>
+                            <p class="text-xs sm:text-sm"><strong>Số thành viên:</strong> 25</p>
+                            <p class="text-xs sm:text-sm"><strong>Thành tích:</strong> Giải Nhì cấp huyện</p>
+                            <p class="text-xs sm:text-sm"><strong>Phí hội viên:</strong> 40.000 VNĐ/tháng</p>
+                            <p class="text-xs sm:text-sm"><strong>Điện thoại liên hệ:</strong> 0987654321</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Nút quay lại ở cuối bài -->
+            <div class="mt-8 pt-4 border-t border-[#E5D5C0] text-center">
+                <a href="index.html" class="inline-block px-6 py-2.5 bg-[#2A7B72] text-white text-sm font-bold rounded-xl hover:bg-[#1F5E56] transition shadow-sm">
+                    ⬅ Quay lại Kho Bài Tập
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1A1A1A] text-[#E8BA5A] text-center py-4 mt-auto border-t-2 border-[#D4A237]">
+        <p class="text-sm">&copy; 2026 Quản lý bài tập nhóm. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
